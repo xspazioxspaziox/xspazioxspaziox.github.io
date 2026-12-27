@@ -4,40 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <!-- =======================
-       STILI GLOBALI
-       - Carica il CSS principale del sito.
-       - Puoi usare percorsi relativi (../../../) oppure root-based (/assets/).
-       - Root-based è consigliato su GitHub Pages utente (più stabile).
-  ======================= -->
-
-  <!-- Esempio relativo (non usato qui): -->
-  <!-- <link rel="preload" href="../../../assets/css/style.css" as="style"> -->
-  <!-- <link rel="stylesheet" href="../../../assets/css/style.css"> -->
-
-  <!-- Esempio root-based (usato qui): -->
+  <!-- =STILI GLOBALI= -->
   <link rel="preload" href="/assets/css/style.css" as="style">
   <link rel="stylesheet" href="/assets/css/style.css">
 
-  <!-- =======================
-       SCRIPT DI INCLUDE
-       - include.js inietta automaticamente header e footer.
-       - defer fa sì che lo script venga eseguito dopo il parsing HTML.
-  ======================= -->
-
-  <!-- Relativo: ../../../assets/js/include.js -->
-  <!-- Oppure root-based: -->
+  <!-- =SCRIPT DI INCLUDE= -->
   <script src="/assets/js/include.js" defer></script>
 
-  <!-- =======================
-       META E TITOLI
-       - Titolo specifico della pagina evento (parte testuale).
-       - Favicon comune a tutto il sito.
-  ======================= -->
+  <!-- =META E TITOLI= -->
   <title>Spazio X — 16 gennaio 2027</title>
-
-  <!-- Relativo: ../../../assets/img/favicon.ico -->
-  <!-- Oppure root-based: -->
   <link rel="icon" href="/assets/img/favicon.ico" type="image/x-icon">
     <link rel="preload"
       href="/assets/fonts/xicons.woff2"
@@ -47,40 +22,23 @@
 </head>
 
 <body>
-  <!-- =======================
-       HEADER
-       - Iniettato dinamicamente via include.js.
-       - Contiene logo, menu o elementi comuni di navigazione.
-  ======================= -->
+  <!-- =HEADER= -->
   <div id="header"></div>
 
-  <!-- =======================
-       TITOLO DI PAGINA
-  ======================= -->
+  <!-- =TITOLO DI PAGINA= -->
   <h1 class="page-title">Spazio <b class="xi-logox fa-4x"></b></h1>
 
-  <!-- =======================
-       CONTENUTO CENTRALE
-       - Layout identico a quello del flyer.
-       - In questo caso la cornice contiene testo scrollabile invece dell’immagine.
-  ======================= -->
+  <!-- =CONTENUTO CENTRALE= -->
   <main class="flyer-container">
     <div class="flyer-block">
 
-      <!-- =======================
-           RIGA SUPERIORE (testata)
-           - Mostra data e orario dell’evento.
-      ======================= -->
+      <!-- =RIGA SUPERIORE (testata)= -->
       <div class="flyer-header">
         <div class="flyer-date">16/01/27</div>
         <div class="flyer-time">21.00→02.00</div>
       </div>
 
-      <!-- =======================
-           CORNICE TESTO
-           - Struttura identica alla cornice immagine.
-           - Contiene una sezione scrollabile con descrizione e link.
-      ======================= -->
+      <!-- =CORNICE TESTO= -->
       <div class="flyer-image">
         <div class="flyer-frame">
           <div class="flyer-scroll">
@@ -97,12 +55,7 @@
         </div>
       </div>
 
-      <!-- =======================
-           RIGA INFERIORE (FOOTER LOCALE)
-           - Allineata con la cornice.
-           - A sinistra: link alla sezione "eventi".
-           - A destra: link alla pagina "flyer" dello stesso evento.
-      ======================= -->
+      <!-- =RIGA INFERIORE (FOOTER LOCALE)= -->
       <div class="flyer-footer">
         <div class="footer-left">
           <a href="../../">index eventi</a>
@@ -115,11 +68,7 @@
     </div>
   </main>
 
-  <!-- =======================
-       FOOTER
-       - Iniettato automaticamente via include.js.
-       - Contiene i contatti, i social e altre informazioni globali.
-  ======================= -->
+  <!-- =FOOTER= -->
   <div id="footer"></div>
 </body>
 </html>
