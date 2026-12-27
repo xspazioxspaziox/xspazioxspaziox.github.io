@@ -6,23 +6,17 @@
   
   <!-- =======================
        STILI GLOBALI
-       - Carica il CSS principale del sito.
-       - L’attributo preload accelera il caricamento.
   ======================= -->
   <link rel="preload" href="/assets/css/style.css" as="style">
   <link rel="stylesheet" href="/assets/css/style.css">
 
   <!-- =======================
        SCRIPT DI INCLUDE
-       - include.js inietta automaticamente header e footer.
-       - defer fa sì che lo script venga eseguito dopo l’HTML.
   ======================= -->
   <script src="/assets/js/include.js" defer></script>
 
   <!-- =======================
        META E TITOLI
-       - Titolo della scheda evento.
-       - Favicon comune a tutto il sito.
   ======================= -->
   <title>Spazio X — 16 gennaio 2027</title>
   <link rel="icon" href="/assets/img/favicon.ico" type="image/x-icon">
@@ -36,28 +30,22 @@
 <body>
   <!-- =======================
        HEADER
-       - Area superiore iniettata via include.js.
-       - Contiene logo, menu o elementi di navigazione.
   ======================= -->
   <div id="header"></div>
 
   <!-- =======================
        TITOLO DELLA PAGINA
-       - Facoltativo: può contenere titolo personalizzato.
   ======================= -->
   <h1 class="page-title">Spazio <b class="xi-logox fa-4x"></b></h1>
 
   <!-- =======================
        BLOCCO CENTRALE
-       - Contiene la struttura principale del flyer (header, immagine, footer).
-       - Centrato verticalmente dallo stile flyer-container.
   ======================= -->
   <main class="flyer-container">
     <div class="flyer-block">
 
       <!-- =======================
            RIGA SUPERIORE DEL FLYER
-           - Mostra le informazioni base dell’evento (data e ora).
       ======================= -->
       <div class="flyer-header">
         <div class="flyer-date">16/01/27</div>
@@ -66,8 +54,6 @@
 
       <!-- =======================
            IMMAGINE DEL FLYER
-           - Mostra il poster o visual dell’evento.
-           - Le dimensioni sono controllate dal CSS (300×375px su desktop).
       ======================= -->
       <div class="flyer-image">
         <img src="/eventi/img/16-01-27.jpg" alt="flyer 16 gennaio">
@@ -75,16 +61,13 @@
 
       <!-- =======================
            RIGA INFERIORE (FOOTER LOCALE)
-           - Allineata alla cornice del flyer.
-           - A sinistra: link alla sezione “eventi”.
-           - A destra: link alla pagina informativa collegata.
       ======================= -->
       <div class="flyer-footer">
         <div class="footer-left">
           <a href="/eventi/">index eventi</a>
         </div>
         <div class="footer-right">
-          <a href="/eventi/2026/16-01-info/">info→</a>
+          <a href="/eventi/2027/16-01-info/">info→</a>
         </div>
       </div>
 
@@ -93,8 +76,6 @@
 
   <!-- =======================
        FOOTER
-       - Iniettato automaticamente via include.js.
-       - Contiene contatti, social o note di copyright.
   ======================= -->
   <div id="footer"></div>
 </body>
